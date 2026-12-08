@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | The Crimson Table</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+    <h2 class="logo">The Crimson Table</h2>
+    <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" aria-current="page">About</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+</header>
+    <main>
+    <section class="hero-section">
+        <div class="hero-layout">
+        <div class="hero-content">
+        <h1>About Us</h1>
+        <h2>Welcome to The Crimson Table</h2>
+        <h3>Where Every Meal Tells a Story</h3>
+        <p>At The Crimson Table, we believe that great food brings people together.
+        Our passion is to create unforgettable dining experiences through delicious
+        food, fresh ingredients and warm hospitality.</p>
+        <p>Whether you are celebrating a special occasion, enjoying a family dinner
+        or simply looking for a wonderful meal. The Crimson Table offers a welcoming atmosphere for everyone.</p>
+       <div class="hero-buttons">
+                        <a href="menu.html" class="btn explore-btn">
+                            View Our Menu
+                        </a>
+                        <a href="contact.html" class="btn contact-btn">
+                            Book a Table
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="images/restro.jpg"
+                         alt="Welcoming restaurant dining area"
+                         class="hero-image">
+                </div>
+            </div>
+        </section>
+<section class="vision-section">
+    <div class="vision-layout">
+        <div class="vision-image-wrapper">
+            <img src="images/momo.jpg"
+                 alt="Traditional Nepali momo served with chutney"
+                 class="vision-image">
+        </div>
+        <div class="vision-content">
+            <h2>Our Vision</h2>
+            <div class="vision-line"></div>
+            <p>
+                Our vision is to bring the authentic
+                flavours of Nepal to every dining table.
+                We aim to create a welcoming environment
+                where customers can enjoy traditional
+                Nepali dishes with a modern touch.
+            </p>
+            <p>
+                At The Crimson Table, we believe food
+                connects people and cultures. From
+                freshly prepared momo to traditional
+                dal bhat, every dish reflects our
+                passion for quality, flavour and hospitality.
+            </p>
+        </div>
+    </div>
+</section>
+        <section class="tasting-journey" aria-labelledby="journey-title">
+            <h2 id="journey-title">A Tasting Journey</h2>
+            <label for="journey-progress">Courses revealed: <span id="journey-count">0 of 4</span></label>
+            <progress id="journey-progress" max="4" value="0"></progress>
+
+            <div id="journey-steps" aria-live="polite">
+                <article class="journey-step" hidden>
+                    <div class="journey-image">
+                        <img src="images/samosa.jpg" alt="">
+                    </div>
+                    <div class="journey-description">
+                        <h3>Starter · Samosa</h3>
+                        <p>Crisp pastry gives way to a filling of spiced potatoes and peas. Try it with a spoonful of tangy chutney.</p>
+                    </div>
+                </article>
+                <article class="journey-step" hidden>
+                    <div class="journey-image">
+                        <img src="images/thukpa.jpg" alt="">
+                    </div>
+                    <div class="journey-description">
+                        <h3>Soup · Chicken Thukpa</h3>
+                        <p>Chicken and noodles come together in a warming Himalayan broth. The savoury soup makes a comforting second course.</p>
+                    </div>
+                </article>
+                <article class="journey-step" hidden>
+                    <div class="journey-image">
+                        <img src="images/dal-bhat.jpg" alt="">
+                    </div>
+                    <div class="journey-description">
+                        <h3>Main · Dal Bhat</h3>
+                        <p>Steamed rice and lentils are the foundation of this everyday Nepali meal. Enjoy them together with vegetables and a little pickle.</p>
+                    </div>
+                </article>
+                <article class="journey-step" hidden>
+                    <div class="journey-image">
+                        <img src="images/selroti.jpg" alt="">
+                    </div>
+                    <div class="journey-description">
+                        <h3>Dessert · Sel Roti</h3>
+                        <p>This lightly sweet Nepali rice bread is fried in a ring until golden. Its crisp edges and soft centre make a satisfying finish.</p>
+                    </div>
+                </article>
+            </div>
+
+            <button class="btn journey-next" type="button" aria-controls="journey-steps journey-links" hidden>Next course</button>
+            <div id="journey-links" class="journey-links" hidden>
+                <a href="menu.html">View the full menu</a>
+                <a href="contact.html">Book a table</a>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER SECTION -->
+    <footer>
+        <p>
+            &copy; 2026 The Crimson Table.
+            All Rights Reserved.
+        </p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/journey.js"></script>
+</body>
+</html>
