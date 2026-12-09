@@ -56,8 +56,8 @@ This website was developed as part of a group coursework project for the COM109 
 | Group Member | Contributions |
 | --- | --- |
 | Salina Thapa | [Developed the Home, Contact, Menu, Gallery, and Testimonials pages using HTML. Worked on website navigation, accessibility, and the booking form structure. Created the js folder and organized journey.js to ensure the interactive Tasting Journey connects correctly to the About page] |
-| [Suraj Magar] | [ Responsible for developing the About page and designing the website using CSS. Worked on responsive layouts, color schemes, typography, food images, the website favicon, and the .gitattributes configuration file.] |
-| [Sanjil] | [Responsible for developing interactive features using JavaScript and jQuery, including booking form validation and gallery image previews. Also responsible for preparing the README.md file to document the project and individual contributions] |
+| Suraj Magar | [ Responsible for developing the About page and designing the website using CSS. Worked on responsive layouts, color schemes, typography, food images, the website favicon, and the .gitattributes configuration file.] |
+| Sanjil Dhakal| [Responsible for developing interactive features using JavaScript and jQuery, including booking form validation and gallery image previews. Also responsible for preparing the README.md file to document the project and individual contributions] |
 
 ## 6. How to Run the Website
 1. Download and extract the project ZIP file.
@@ -78,8 +78,8 @@ This website was developed for the COM109 Client-Side Development coursework at 
 ### Image Credits
 The site uses the same dining room photograph for the background, home page, About page and gallery.
 
-| File | Subject | Photographer | Source | Licence | Changes |
-| --- | --- | --- | --- | --- | --- |
+| File | Subject | Photographer | Source | Licence | 
+| --- | --- | --- | --- | --- |
 | `images/restro.jpg` | Restaurant dining room | Nilo Velez | [WordPress Photo Directory](https://wordpress.org/photos/photo/520677d649/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
 | `images/thukpa.jpg` | A bowl of Thukpa | Arunabha.Goswami | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_bowl_of_Thukpa.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `images/momo.jpg` | Steamed momo | Manjil Aryal | [WordPress Photo Directory](https://wordpress.org/photos/photo/9076a27f6d/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
