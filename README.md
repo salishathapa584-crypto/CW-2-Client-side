@@ -74,22 +74,20 @@ Git was used to track changes and manage the development of the project.
 
 ## 8. Acknowledgements
 This website was developed for the COM109 Client-Side Development coursework at Ulster University.
-### AI Assistance
-ChatGPT was used during development to help with HTML, CSS, JavaScript and jQuery, including code generation, explanations, debugging, styling suggestions and form validation.
-The generated code was reviewed, modified and tested during the development process.
+
 ### Image Credits
 The site uses the same dining room photograph for the background, home page, About page and gallery.
 
 | File | Subject | Photographer | Source | Licence | Changes |
 | --- | --- | --- | --- | --- | --- |
-| `images/restro.jpg` | Restaurant dining room | Nilo Velez | [WordPress Photo Directory](https://wordpress.org/photos/photo/520677d649/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized to 1920 × 1280 and compressed |
-| `images/thukpa.jpg` | A bowl of Thukpa | Arunabha.Goswami | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_bowl_of_Thukpa.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Resized to 1200 × 800 and compressed under the same licence |
-| `images/momo.jpg` | Steamed momo | Manjil Aryal | [WordPress Photo Directory](https://wordpress.org/photos/photo/9076a27f6d/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized and compressed to 1200 × 900 with a 4:3 crop |
-| `images/curry.jpg` | Chicken curry | Mehedi Hasan | [WordPress Photo Directory](https://wordpress.org/photos/photo/5176a4616c/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized and compressed to 1200 × 900 |
-| `images/samosa.jpg` | Samosa | Abhishek Chaurasiya | [WordPress Photo Directory](https://wordpress.org/photos/photo/351675d04e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized and compressed to 1200 × 900 with a 4:3 crop |
-| `images/chowmein.jpg` | Stir-fried noodles with vegetables | Mohammed Kateregga | [WordPress Photo Directory](https://wordpress.org/photos/photo/77169de76e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Cropped to 4:3, resized to 1200 × 900 and compressed |
-| `images/dal-bhat.jpg` | Dal bhat served on a brass thali | Alina Kakshapati | [WordPress Photo Directory](https://wordpress.org/photos/photo/26968aea0e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized and compressed to 1200 × 900 |
-| `images/selroti.jpg` | Sel roti with tea | KafleG | [WordPress Photo Directory](https://wordpress.org/photos/photo/9186572b0d/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Cropped to 4:3, resized to 1200 × 900 and compressed |
+| `images/restro.jpg` | Restaurant dining room | Nilo Velez | [WordPress Photo Directory](https://wordpress.org/photos/photo/520677d649/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
+| `images/thukpa.jpg` | A bowl of Thukpa | Arunabha.Goswami | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_bowl_of_Thukpa.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `images/momo.jpg` | Steamed momo | Manjil Aryal | [WordPress Photo Directory](https://wordpress.org/photos/photo/9076a27f6d/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
+| `images/curry.jpg` | Chicken curry | Mehedi Hasan | [WordPress Photo Directory](https://wordpress.org/photos/photo/5176a4616c/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `images/samosa.jpg` | Samosa | Abhishek Chaurasiya | [WordPress Photo Directory](https://wordpress.org/photos/photo/351675d04e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
+| `images/chowmein.jpg` | Stir-fried noodles with vegetables | Mohammed Kateregga | [WordPress Photo Directory](https://wordpress.org/photos/photo/77169de76e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
+| `images/dal-bhat.jpg` | Dal bhat served on a brass thali | Alina Kakshapati | [WordPress Photo Directory](https://wordpress.org/photos/photo/26968aea0e/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `images/selroti.jpg` | Sel roti with tea | KafleG | [WordPress Photo Directory](https://wordpress.org/photos/photo/9186572b0d/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 
 
 ### External Libraries
 jQuery 3.7.1 was used to implement interactive features, including the gallery image preview and booking information toggle.
